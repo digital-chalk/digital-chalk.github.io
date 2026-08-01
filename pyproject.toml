@@ -1,0 +1,20 @@
+# --------------------------------------------------------------------------------------------------
+# SPDX-License-Identifier: Apache-2.0
+# --------------------------------------------------------------------------------------------------
+
+[project]
+name = "digital-chalk"
+version = "1.0.0"
+description = "A Collection of Courses for Computational Science"
+requires-python = ">=3.9"
+dependencies = [
+	"mkdocs>=1.6",
+	"mkdocs-materialx>=10.1.3",
+]
+
+# This is a docs-only project, not something meant to be built/published as a
+# Python package, so we tell uv to treat it as a plain dependency manifest
+# rather than requiring a build backend.
+[tool.uv]
+package = false
+
