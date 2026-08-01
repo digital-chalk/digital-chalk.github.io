@@ -1,5 +1,5 @@
 ---
-title: The specific page with hidden the header 1 title
+title: Home
 template: home.html
 ---
 
@@ -9,14 +9,7 @@ width="100%" style="max-height: 140px; object-fit: cover; border-radius: 8px;"
 />
 </p>
 
-
 The website is a collection of resources and tools to learn computational
-physics.
-
-##  The Basics
-
-
-- [Programming in C](/basics/programming-in-c)
-- [Explore Calculus using Python](/basics/explore-calculus-using-python)
-- [Web Development using HTML5](/basics/web-development-using-html5)
-
+physics. The topics on this page are arranged in a logical order to help you
+follow along step-by-step as you learn. You can find the complete set of
+lessons listed under [**Courses**](courses.md).

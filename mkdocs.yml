@@ -5,6 +5,7 @@ site_name: Digital Chalk
 site_description: A Collection of Courses for Computational Science
 site_url: https://digital-chalk.github.io
 
+
 theme:
   name: materialx
   custom_dir: overrides/
@@ -28,8 +29,18 @@ theme:
     - search.highlight
     - content.code.copy
 
+plugins:
+  - search
+  - macros
+
 nav:
   - Home: index.md
+  - Courses: courses.md
+  - Recent: recent.md
+  - Tools:
+      - Environment: tools/environment/index.md
+      - Git: tools/git/index.md
+
 
 markdown_extensions:
   - admonition
@@ -37,3 +48,7 @@ markdown_extensions:
   - pymdownx.superfences
   - toc:
       permalink: true
+
+copyright: >
+  Copyright &copy; <a href="https://github.com/jayeshbadwaik" target="_blank" rel="noopener">Jayesh Badwaik</a>.
+  Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>.

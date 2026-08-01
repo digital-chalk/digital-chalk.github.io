@@ -9,6 +9,7 @@ description = "A Collection of Courses for Computational Science"
 requires-python = ">=3.9"
 dependencies = [
 	"mkdocs>=1.6",
+	"mkdocs-macros-plugin>=1.5.0",
 	"mkdocs-materialx>=10.1.3",
 ]
 
